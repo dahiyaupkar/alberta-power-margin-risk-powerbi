@@ -1,0 +1,11 @@
+# Power BI: machine-specific files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Secrets: AESO API key
+.env
+*.env
+
+# OS junk (Mac + Windows)
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+Setup notes: tools, versions and how to run the project.
