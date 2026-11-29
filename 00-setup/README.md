@@ -1,1 +1,2 @@
-Setup notes: tools, versions and how to run the project.
+# 00 · Setup
+Tools, versions and how to install and run this project.

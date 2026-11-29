@@ -1,1 +1,2 @@
-Setup notes: tools, versions and how to run the project.
+# 03 · Data
+SQL scripts and views, data and KPI dictionary, data-quality report, and the star-schema data model.

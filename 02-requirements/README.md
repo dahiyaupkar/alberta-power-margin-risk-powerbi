@@ -1,1 +1,2 @@
-Setup notes: tools, versions and how to run the project.
+# 02 · Requirements
+User stories with acceptance criteria, MoSCoW-prioritized backlog, current and future process maps, system map, gap analysis and traceability table.

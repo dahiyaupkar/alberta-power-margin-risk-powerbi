@@ -1,1 +1,2 @@
-Setup notes: tools, versions and how to run the project.
+# 05 · Delivery
+UAT plan, test cases, defect log, reconciliation, user guide and release notes.

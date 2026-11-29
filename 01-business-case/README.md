@@ -1,1 +1,2 @@
-Setup notes: tools, versions and how to run the project.
+# 01 · Business Case
+Project charter, business case with value estimate, stakeholder map, RACI chart and stakeholder interview notes.
