@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AlbertaPowerMarginRisk"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0221f0e6-101e-459a-9f97-c72c1eb39547"
+  }
+}
