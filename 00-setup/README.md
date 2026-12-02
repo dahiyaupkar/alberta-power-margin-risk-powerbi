@@ -1,4 +1,4 @@
-## Setup
+# Setup
 
 Tools, versions and how to run the Alberta Power Margin & Risk project.
 
@@ -17,8 +17,8 @@ Tools, versions and how to run the Alberta Power Margin & Risk project.
 | PostgreSQL | 18.7 | Project database | Windows service `postgresql-x64-18`, port 5432 (starts automatically) |
 | DBeaver Community | 26.2.5 | SQL editor | Connect to `localhost:5432`, database `postgres` |
 | VS Code | 1.148.0 | Editing README, Markdown and project files | Open the repo folder |
-| Git | git version 2.56.1.windows.1 | Version control | `git --version` |
-| GitHub Desktop | 1.5.0 | Commit and push | Open the repo |
+| Git | 2.56.1 | Version control | `git --version` |
+| GitHub app | 1.5.0 | Commit and push | Open the repo |
 | Google Docs / Sheets | Web | BA documents, manual report rebuild | Browser |
 | draw.io | Web | Process and system maps | Browser |
 
