@@ -17,4 +17,6 @@ This project follows a Business Analyst through the full fix: defining what lead
 
 ## Status
 
-Phase 0 in progress.
+Phase 0 (tools setup) complete, December 2, 2026. See [00-setup](00-setup/) for the tools and how to run the project.
+
+Next: Phase 1, understand the business.

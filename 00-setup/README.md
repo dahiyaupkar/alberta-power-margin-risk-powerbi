@@ -45,4 +45,4 @@ The report is saved as a Power BI Project (.pbip), so the report and model are s
 
 ## Known issues
 
-- **UTC vs MPT offset:** AESO returns `begin_datetime_utc` and `begin_datetime_mpt` 6 hours apart, while Alberta winter time is normally UTC−7. To be investigated in Phase 3 before joining hourly data.
+- **UTC vs MPT offset (explained):** AESO's `begin_datetime_utc` and `begin_datetime_mpt` are 6 hours apart, even in winter. That's expected: Alberta stopped changing clocks on November 1, 2026 and stays on Alberta Time (UTC−6) all year ([Government of Alberta](https://www.alberta.ca/albertas-new-time-system-abt)). Data before that date follows the old rules (UTC−7 in winter, with 23- and 25-hour days), so Phase 3 still checks for them.
