@@ -39,7 +39,7 @@ The report is saved as a Power BI Project (.pbip), so the report and model are s
 
 ## Secrets
 
-- The AESO key is stored **outside the repo** in `%USERPROFILE%\aeso.env`.
+- The AESO key is stored **outside the repo** in `%USERPROFILE%\Secrets\aeso.env`.
 - `.gitignore` also blocks `.env` and `*.env` as a backup.
 - No API keys or passwords are committed to this repo.
 
